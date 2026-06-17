@@ -1,10 +1,16 @@
-# Autocorrelation_OH_water
+## Orientational Dynamics & Time Correlation Functions
 
-Liquid water molecules form a hydrogen-bonded network characterized by continuous breaking and reformation due to thermal fluctuations. These dynamics are intrinsically linked to both the translational and rotational motion of the molecules. To quantify these processes in our molecular dynamics (MD) simulations, we analyze the orientational time correlation function (OTCF), C2​(t), of the \ceO−H bond:
-C2​(t)=⟨P2​(u(0)⋅u(0))⟩⟨P2​(u(0)⋅u(t))⟩​
+Liquid water molecules form a hydrogen-bonded network characterized by continuous breaking and reformation due to thermal fluctuations. These dynamics are intrinsically linked to both the translational and rotational motion of the molecules. 
 
-where P2​(x) is the second-rank Legendre polynomial defined as:
-P2​(x)=23x2−1​
+To quantify these processes in our molecular dynamics (MD) simulations, we analyze the second-rank orientational time correlation function (OTCF), $C_2(t)$, of the $\text{O–H}$ bond:
 
-In this expression, u(t) represents the unit vector along the \ceO−H bond axis at time t. The dot product u(0)⋅u(t)=cosθ(t) defines the cosine of the angle between the bond vector at the initial time 0 and time t.
+$$C_2(t) = \frac{\langle P_2(\mathbf{u}(0) \cdot \mathbf{u}(t)) \rangle}{\langle P_2(\mathbf{u}(0) \cdot \mathbf{u}(0)) \rangle}$$
 
+Where $P_2(x)$ is the second-rank Legendre polynomial defined as:
+
+$$P_2(x) = \frac{3x^2 - 1}{2}$$
+
+In this expression:
+* $\mathbf{u}(t)$ represents the unit vector along the $\text{O–H}$ bond axis at time $t$.
+* The dot product $\mathbf{u}(0) \cdot \mathbf{u}(t) = \cos\theta(t)$ defines the cosine of the angle $\theta$ swept by the bond vector between the initial time $0$ and time $t$.
+* The angled brackets $\langle \dots \rangle$ denote an ensemble average over multiple time origins and all active water molecules in the system.
