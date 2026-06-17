@@ -14,3 +14,9 @@ In this expression:
 * $\mathbf{u}(t)$ represents the unit vector along the $\text{O–H}$ bond axis at time $t$.
 * The dot product $\mathbf{u}(0) \cdot \mathbf{u}(t) = \cos\theta(t)$ defines the cosine of the angle $\theta$ swept by the bond vector between the initial time $0$ and time $t$.
 * The angled brackets $\langle \dots \rangle$ denote an ensemble average over multiple time origins and all active water molecules in the system.
+
+The orientational time correlation function $C_2(t)$ is particularly useful because it is the function directly related to NMR relaxation rates. From this, the reorientational correlation time ($\tau_2$) can be obtained by integrating $C_2(t)$ over time:
+
+$$\tau_2 = \int_{0}^{\infty} C_2(t) \, dt$$
+
+
